@@ -7,3 +7,4 @@ Patrones usados:
 * Composite: Tratar los objetos compuesto por ejemplo (cliente o factura) como un objeto simple para su facil manejo 
 * Prototype: Para el encryptamiento de los objetos y su posterior almacenamiento 
 * Factory: Fabrica para usuarios, productos , facturas etc .. 
+* Delegate: Union de varias clases en una para su uso (Interfaz, Factura etc)
