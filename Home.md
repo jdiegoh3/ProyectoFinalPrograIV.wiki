@@ -8,3 +8,4 @@ Patrones usados:
 * Prototype: Para el encryptamiento de los objetos y su posterior almacenamiento 
 * Factory: Fabrica para usuarios, productos , facturas etc .. 
 * Delegate: Union de varias clases en una para su uso (Interfaz, Factura etc)
+* Fachada:  Implementado gracias a que motivado por la necesidad de estructurar un entorno de programación(Visual , grafico y amigable) y reducir su complejidad con la división en subsistemas.
